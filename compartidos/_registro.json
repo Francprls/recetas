@@ -6,8 +6,10 @@
    "tipo": "copia",
    "evento": "2026-11-13",
    "vence": "2026-11-14",
-   "estado": "activo",
-   "creado": "2026-11-07T03:38:21.006Z"
+   "estado": "vencido",
+   "creado": "2026-11-07T03:38:21.006Z",
+   "causa": "vencido",
+   "cierre": "2026-12-04T11:27:09.385Z"
   }
  }
 }
